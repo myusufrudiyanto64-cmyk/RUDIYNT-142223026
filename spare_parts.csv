@@ -1,0 +1,21 @@
+Kode Part,Nama Part,Kategori,Brand,Stok (Unit),Stok Minimum,Status Stok,Harga Satuan (Rp),Nilai Stok (Rp),Supplier,Lead Time (Hari)
+SP-001,Kontaktor 3P 25A,Electrical,Siemens,31,4,Aman,2445202,,Toko Jaya Teknik,3
+SP-002,Relay Thermal 10A,Electrical,Schneider,9,7,Rendah,382274,,Mitra Elektrik,2
+SP-003,Kabel NYY 4x6mm,Electrical,Supreme,35,9,Aman,971600,,Abadi Spare Parts,8
+SP-004,Inverter 5.5kW,Motor/Drive,Mitsubishi,28,7,Aman,2493453,,Abadi Spare Parts,5
+SP-005,Bearing 6205ZZ,Mechanical,SKF,36,3,Aman,441215,,Mitra Elektrik,11
+SP-006,Bearing 6306-2RS,Mechanical,NSK,13,7,Aman,365524,,Mitra Elektrik,4
+SP-007,Wire Rope 12mm,Mechanical,Bridon,11,4,Aman,681545,,Toko Jaya Teknik,7
+SP-008,Hook C-Type 5T,Mechanical,Local,28,10,Aman,1246630,,Toko Jaya Teknik,4
+SP-009,Oli Gearbox SAE90,Consumable,Pertamina,18,7,Aman,1929345,,Toko Jaya Teknik,11
+SP-010,Grease Bearing,Consumable,Shell,14,7,Aman,2498756,,Mitra Elektrik,7
+SP-011,Motor Brake Pad,Motor/Drive,OEM,7,6,Rendah,649906,,Sumber Makmur,14
+SP-012,Limit Switch,Electrical,Omron,9,4,Aman,275140,,Mitra Elektrik,13
+SP-013,Panel Indikator,Electrical,IDEC,19,7,Aman,1866943,,Toko Jaya Teknik,8
+SP-014,Sheave Block 5T,Mechanical,Local,44,7,Aman,1713243,,Sumber Makmur,9
+SP-015,Fuse 16A,Electrical,Legrand,34,10,Aman,1861093,,Toko Jaya Teknik,10
+SP-016,Gearbox Worm 1:40,Motor/Drive,Transtecno,2,9,Kritis,1376914,,Sumber Makmur,1
+SP-017,Terminal Block,Electrical,Phoenix,5,6,Kritis,2437559,,Toko Jaya Teknik,13
+SP-018,Seal Kit Gearbox,Mechanical,NOK,43,7,Aman,2441955,,Toko Jaya Teknik,13
+SP-019,Push Button NO,Electrical,Schneider,48,5,Aman,1998423,,Abadi Spare Parts,5
+SP-020,Power Supply 24VDC,Electrical,Meanwell,11,9,Rendah,2087447,,Toko Jaya Teknik,8

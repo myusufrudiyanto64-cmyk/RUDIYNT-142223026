@@ -1,0 +1,7 @@
+Crane ID,Total Breakdown,Total Downtime (Jam),Total Repair (Jam),MTBF (Jam),MTTR (Jam)
+HC-01,31.0,158.1,110.5,183.3,3.6
+HC-02,25.0,140.8,103.1,228.0,4.1
+HC-03,14.0,60.4,36.0,412.8,2.6
+HC-04,30.0,144.2,100.0,189.9,3.3
+HC-05,20.0,94.4,66.7,287.3,3.3
+TOTAL,,,,,

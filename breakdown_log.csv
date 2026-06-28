@@ -1,0 +1,121 @@
+ID,Tanggal,Bulan,Crane ID,Kategori Kerusakan,Komponen,Tingkat Keparahan,Jam Perbaikan (Jam),Total Downtime (Jam),Teknisi,Biaya Material (Rp),Status
+BD-0001,2024-01-04,January,HC-05,Electrical/Control,Kabel Power,Tinggi,4.5,6.2,Dani P.,4953862,Pending
+BD-0002,2024-01-13,January,HC-04,Electrical/Control,Kabel Power,Rendah,0.7,2.9,Dani P.,1889795,Selesai
+BD-0003,2024-01-14,January,HC-04,Motor/Drive,Rem Motor,Sedang,0.6,3.0,Budi S.,445240,Selesai
+BD-0004,2024-01-16,January,HC-02,Mechanical,Hook,Rendah,1.1,2.0,Eko W.,582909,Pending
+BD-0005,2024-01-17,January,HC-05,Electrical/Control,Sensor Limit,Sedang,2.2,3.3,Eko W.,4488532,Selesai
+BD-0006,2024-01-17,January,HC-01,Motor/Drive,Rem Motor,Rendah,1.5,2.7,Budi S.,4554433,Selesai
+BD-0007,2024-01-23,January,HC-01,Electrical/Control,Panel Kontrol,Sedang,1.2,2.7,Dani P.,3697075,Selesai
+BD-0008,2024-01-24,January,HC-01,Motor/Drive,Gearbox,Rendah,3.3,4.1,Dani P.,4249220,Selesai
+BD-0009,2024-01-29,January,HC-01,Electrical/Control,Kabel Power,Tinggi,10.6,12.7,Dani P.,4308584,Selesai
+BD-0010,2024-02-03,February,HC-03,Electrical/Control,Relay,Rendah,4.0,5.4,Agus R.,4574639,Selesai
+BD-0011,2024-02-05,February,HC-03,Electrical/Control,Kabel Power,Sedang,0.6,2.9,Eko W.,213382,Selesai
+BD-0012,2024-02-06,February,HC-03,Electrical/Control,Panel Kontrol,Sedang,1.6,3.1,Agus R.,535911,Selesai
+BD-0013,2024-02-10,February,HC-01,Motor/Drive,Rem Motor,Rendah,11.0,13.1,Budi S.,4126783,Selesai
+BD-0014,2024-02-10,February,HC-02,Planned Overhaul,Penggantian Oli,Tinggi,3.2,5.5,Eko W.,4662086,Selesai
+BD-0015,2024-02-14,February,HC-05,Electrical/Control,Panel Kontrol,Rendah,0.6,1.8,Fajar M.,3599538,Selesai
+BD-0016,2024-02-17,February,HC-02,Electrical/Control,Kabel Power,Rendah,5.8,7.0,Dani P.,3396989,Selesai
+BD-0017,2024-02-17,February,HC-05,Electrical/Control,Sensor Limit,Sedang,1.0,3.1,Eko W.,1065056,Selesai
+BD-0018,2024-02-19,February,HC-01,Electrical/Control,Relay,Tinggi,4.9,5.8,Dani P.,226448,Selesai
+BD-0019,2024-02-21,February,HC-02,Electrical/Control,Kabel Power,Tinggi,4.2,6.2,Budi S.,645533,Selesai
+BD-0020,2024-02-22,February,HC-01,Mechanical,Hook,Rendah,1.8,2.5,Budi S.,2821835,Selesai
+BD-0021,2024-02-22,February,HC-02,Mechanical,Struktur Girder,Sedang,1.7,2.3,Dani P.,4121951,Selesai
+BD-0022,2024-02-27,February,HC-02,Electrical/Control,Kabel Power,Sedang,4.4,6.2,Fajar M.,4883613,Pending
+BD-0023,2024-03-04,March,HC-04,Mechanical,Hook,Sedang,0.9,2.8,Eko W.,1647274,Selesai
+BD-0024,2024-03-12,March,HC-04,Mechanical,Wire Rope,Sedang,4.9,6.4,Dani P.,3603235,Pending
+BD-0025,2024-03-12,March,HC-01,Motor/Drive,Gearbox,Sedang,0.6,1.3,Budi S.,558455,Pending
+BD-0026,2024-03-14,March,HC-01,Electrical/Control,Panel Kontrol,Sedang,1.6,3.1,Agus R.,1657174,Selesai
+BD-0027,2024-03-20,March,HC-04,Mechanical,Struktur Girder,Rendah,2.1,4.1,Agus R.,3588999,Selesai
+BD-0028,2024-03-22,March,HC-04,Electrical/Control,Panel Kontrol,Rendah,1.5,2.3,Agus R.,682374,Pending
+BD-0029,2024-03-24,March,HC-01,Planned Overhaul,Overhaul Berkala,Tinggi,3.5,5.7,Fajar M.,173797,Selesai
+BD-0030,2024-03-24,March,HC-02,Mechanical,Hook,Rendah,7.2,8.8,Eko W.,4123853,Pending
+BD-0031,2024-03-28,March,HC-04,Mechanical,Hook,Tinggi,1.6,2.3,Budi S.,1431076,Pending
+BD-0032,2024-04-08,April,HC-04,Electrical/Control,Kontaktor,Sedang,5.6,7.8,Dani P.,3866886,Selesai
+BD-0033,2024-04-11,April,HC-05,Electrical/Control,Sensor Limit,Sedang,2.1,3.0,Eko W.,1348529,Selesai
+BD-0034,2024-04-17,April,HC-02,Electrical/Control,Panel Kontrol,Sedang,9.1,10.2,Budi S.,4908516,Selesai
+BD-0035,2024-04-18,April,HC-01,Electrical/Control,Panel Kontrol,Sedang,1.9,4.3,Budi S.,4950436,Pending
+BD-0036,2024-04-18,April,HC-01,Planned Overhaul,Penggantian Oli,Rendah,2.6,3.7,Fajar M.,722023,Selesai
+BD-0037,2024-04-20,April,HC-05,Electrical/Control,Kontaktor,Rendah,3.3,4.8,Budi S.,2023033,Pending
+BD-0038,2024-04-21,April,HC-05,Electrical/Control,Kontaktor,Rendah,7.7,8.7,Agus R.,4906325,Selesai
+BD-0039,2024-04-22,April,HC-01,Electrical/Control,Kabel Power,Sedang,13.2,14.2,Eko W.,4946198,Selesai
+BD-0040,2024-04-22,April,HC-02,Motor/Drive,Inverter,Sedang,1.3,3.3,Dani P.,2052242,Selesai
+BD-0041,2024-04-24,April,HC-02,Electrical/Control,Sensor Limit,Sedang,3.5,5.1,Dani P.,3885477,Selesai
+BD-0042,2024-04-26,April,HC-01,Electrical/Control,Kontaktor,Tinggi,1.7,2.6,Eko W.,4772732,Selesai
+BD-0043,2024-04-27,April,HC-05,Electrical/Control,Kontaktor,Sedang,3.9,4.4,Agus R.,4293668,Selesai
+BD-0044,2024-04-29,April,HC-03,Electrical/Control,Relay,Rendah,3.6,4.4,Budi S.,2099206,Selesai
+BD-0045,2024-04-29,April,HC-02,Motor/Drive,Inverter,Sedang,8.8,9.6,Eko W.,4606842,Selesai
+BD-0046,2024-05-05,May,HC-05,Electrical/Control,Kabel Power,Rendah,8.3,10.6,Budi S.,4702341,Selesai
+BD-0047,2024-05-05,May,HC-02,Electrical/Control,Kontaktor,Sedang,5.6,7.2,Dani P.,1018285,Selesai
+BD-0048,2024-05-06,May,HC-02,Motor/Drive,Rem Motor,Rendah,0.8,3.1,Dani P.,2413542,Selesai
+BD-0049,2024-05-15,May,HC-02,Mechanical,Sheave,Sedang,1.7,2.9,Dani P.,4289678,Pending
+BD-0050,2024-05-15,May,HC-01,Motor/Drive,Inverter,Tinggi,7.0,9.1,Budi S.,3603211,Selesai
+BD-0051,2024-05-16,May,HC-01,Motor/Drive,Motor Hoist,Rendah,1.0,3.3,Dani P.,1147394,Selesai
+BD-0052,2024-05-17,May,HC-04,Motor/Drive,Motor Travel,Rendah,0.8,2.6,Fajar M.,3637697,Selesai
+BD-0053,2024-05-18,May,HC-01,Electrical/Control,Kontaktor,Rendah,2.9,4.8,Agus R.,4626743,Selesai
+BD-0054,2024-05-20,May,HC-05,Motor/Drive,Inverter,Rendah,4.2,5.2,Fajar M.,1292300,Pending
+BD-0055,2024-05-22,May,HC-01,Electrical/Control,Relay,Sedang,3.6,5.8,Dani P.,3108918,Selesai
+BD-0056,2024-05-22,May,HC-02,Motor/Drive,Inverter,Sedang,0.8,2.0,Agus R.,912295,Selesai
+BD-0057,2024-05-22,May,HC-04,Electrical/Control,Kabel Power,Rendah,11.3,12.6,Fajar M.,1346487,Selesai
+BD-0058,2024-05-28,May,HC-02,Mechanical,Hook,Sedang,5.3,6.8,Eko W.,257923,Selesai
+BD-0059,2024-05-30,May,HC-04,Motor/Drive,Inverter,Sedang,1.2,3.1,Agus R.,2288128,Selesai
+BD-0060,2024-06-10,June,HC-04,Electrical/Control,Kontaktor,Rendah,3.6,4.5,Budi S.,3998434,Selesai
+BD-0061,2024-06-10,June,HC-04,Planned Overhaul,Penggantian Oli,Tinggi,7.9,9.1,Dani P.,2610126,Selesai
+BD-0062,2024-06-15,June,HC-01,Electrical/Control,Relay,Tinggi,2.2,4.6,Agus R.,3392574,Selesai
+BD-0063,2024-06-21,June,HC-01,Planned Overhaul,Kalibrasi,Tinggi,1.5,2.8,Dani P.,2995627,Pending
+BD-0064,2024-06-23,June,HC-03,Mechanical,Struktur Girder,Sedang,1.1,2.7,Budi S.,1017556,Selesai
+BD-0065,2024-06-25,June,HC-05,Planned Overhaul,Penggantian Oli,Sedang,3.0,3.7,Dani P.,370924,Selesai
+BD-0066,2024-06-30,June,HC-04,Motor/Drive,Rem Motor,Tinggi,1.0,2.5,Dani P.,2681316,Pending
+BD-0067,2024-07-02,July,HC-05,Mechanical,Struktur Girder,Sedang,4.1,6.0,Budi S.,3281253,Selesai
+BD-0068,2024-07-04,July,HC-01,Electrical/Control,Panel Kontrol,Rendah,5.5,7.6,Eko W.,64187,Selesai
+BD-0069,2024-07-05,July,HC-04,Mechanical,Sheave,Tinggi,2.6,4.1,Budi S.,2819918,Selesai
+BD-0070,2024-07-08,July,HC-03,Mechanical,Wire Rope,Sedang,4.1,6.2,Fajar M.,2644467,Pending
+BD-0071,2024-07-12,July,HC-04,Mechanical,Sheave,Sedang,1.9,2.6,Dani P.,4700748,Selesai
+BD-0072,2024-07-13,July,HC-04,Motor/Drive,Motor Travel,Rendah,2.4,4.0,Eko W.,1509847,Selesai
+BD-0073,2024-07-13,July,HC-05,Electrical/Control,Sensor Limit,Sedang,0.6,1.2,Budi S.,2599087,Selesai
+BD-0074,2024-07-13,July,HC-04,Mechanical,Hook,Sedang,0.9,2.4,Fajar M.,2753222,Pending
+BD-0075,2024-07-21,July,HC-04,Mechanical,Bearing,Rendah,3.4,4.1,Agus R.,4338038,Pending
+BD-0076,2024-07-24,July,HC-01,Electrical/Control,Relay,Sedang,2.8,4.6,Dani P.,4373924,Selesai
+BD-0077,2024-08-02,August,HC-02,Motor/Drive,Motor Hoist,Tinggi,2.7,3.8,Dani P.,1934422,Selesai
+BD-0078,2024-08-04,August,HC-01,Mechanical,Hook,Rendah,2.2,2.9,Budi S.,2103888,Pending
+BD-0079,2024-08-04,August,HC-01,Electrical/Control,Kabel Power,Tinggi,5.9,7.8,Eko W.,3526583,Selesai
+BD-0080,2024-08-17,August,HC-04,Electrical/Control,Sensor Limit,Rendah,1.0,2.0,Eko W.,2096689,Selesai
+BD-0081,2024-08-20,August,HC-01,Motor/Drive,Motor Hoist,Sedang,3.7,4.8,Eko W.,1885772,Selesai
+BD-0082,2024-08-22,August,HC-01,Planned Overhaul,Inspeksi Rutin,Sedang,2.9,4.6,Fajar M.,2140426,Selesai
+BD-0083,2024-08-23,August,HC-02,Electrical/Control,Sensor Limit,Rendah,1.8,3.8,Eko W.,4505457,Selesai
+BD-0084,2024-08-24,August,HC-05,Electrical/Control,Sensor Limit,Rendah,0.6,1.2,Fajar M.,3629760,Pending
+BD-0085,2024-09-12,September,HC-04,Mechanical,Hook,Sedang,2.4,3.1,Eko W.,2224256,Selesai
+BD-0086,2024-09-15,September,HC-05,Electrical/Control,Panel Kontrol,Sedang,1.1,2.5,Eko W.,2056939,Selesai
+BD-0087,2024-09-30,September,HC-01,Electrical/Control,Sensor Limit,Sedang,3.5,4.1,Dani P.,2017074,Selesai
+BD-0088,2024-10-01,October,HC-03,Electrical/Control,Panel Kontrol,Sedang,2.6,4.8,Fajar M.,725934,Selesai
+BD-0089,2024-10-06,October,HC-02,Motor/Drive,Motor Travel,Rendah,0.7,2.5,Eko W.,1331823,Selesai
+BD-0090,2024-10-06,October,HC-04,Electrical/Control,Kontaktor,Sedang,9.0,10.7,Eko W.,2825634,Pending
+BD-0091,2024-10-09,October,HC-01,Electrical/Control,Sensor Limit,Sedang,2.3,3.9,Agus R.,3574419,Pending
+BD-0092,2024-10-12,October,HC-05,Planned Overhaul,Overhaul Berkala,Sedang,10.2,12.5,Eko W.,4051196,Selesai
+BD-0093,2024-10-14,October,HC-03,Electrical/Control,Panel Kontrol,Rendah,0.8,1.3,Eko W.,3565005,Selesai
+BD-0094,2024-10-17,October,HC-02,Electrical/Control,Sensor Limit,Sedang,0.7,1.8,Dani P.,3706057,Pending
+BD-0095,2024-10-22,October,HC-04,Mechanical,Wire Rope,Rendah,5.6,6.7,Dani P.,3441654,Selesai
+BD-0096,2024-10-28,October,HC-02,Electrical/Control,Sensor Limit,Sedang,3.5,5.8,Fajar M.,4530553,Selesai
+BD-0097,2024-10-29,October,HC-05,Motor/Drive,Gearbox,Tinggi,1.5,2.4,Fajar M.,277348,Selesai
+BD-0098,2024-11-04,November,HC-02,Mechanical,Bearing,Tinggi,14.5,15.8,Eko W.,1574453,Selesai
+BD-0099,2024-11-05,November,HC-04,Electrical/Control,Panel Kontrol,Sedang,1.8,4.2,Dani P.,1825535,Pending
+BD-0100,2024-11-07,November,HC-03,Mechanical,Sheave,Sedang,4.7,6.7,Eko W.,2384185,Pending
+BD-0101,2024-11-12,November,HC-01,Electrical/Control,Panel Kontrol,Tinggi,2.6,4.8,Eko W.,212598,Selesai
+BD-0102,2024-11-17,November,HC-02,Electrical/Control,Panel Kontrol,Tinggi,2.0,2.5,Budi S.,387709,Selesai
+BD-0103,2024-11-21,November,HC-02,Mechanical,Hook,Rendah,1.7,4.1,Budi S.,1328275,Selesai
+BD-0104,2024-11-21,November,HC-04,Planned Overhaul,Penggantian Oli,Sedang,3.5,4.9,Budi S.,4780919,Selesai
+BD-0105,2024-11-23,November,HC-03,Electrical/Control,Sensor Limit,Sedang,3.8,5.8,Dani P.,1457517,Selesai
+BD-0106,2024-11-23,November,HC-03,Mechanical,Hook,Sedang,0.8,2.3,Budi S.,4904359,Selesai
+BD-0107,2024-11-25,November,HC-05,Electrical/Control,Panel Kontrol,Sedang,2.2,4.5,Eko W.,3377378,Selesai
+BD-0108,2024-11-27,November,HC-05,Electrical/Control,Kontaktor,Rendah,1.0,3.0,Agus R.,904810,Selesai
+BD-0109,2024-11-28,November,HC-01,Motor/Drive,Rem Motor,Rendah,0.8,2.7,Fajar M.,394512,Selesai
+BD-0110,2024-12-01,December,HC-04,Electrical/Control,Kabel Power,Tinggi,4.2,4.9,Dani P.,628451,Selesai
+BD-0111,2024-12-04,December,HC-04,Electrical/Control,Kontaktor,Tinggi,1.9,3.1,Eko W.,935324,Pending
+BD-0112,2024-12-09,December,HC-04,Mechanical,Sheave,Tinggi,13.3,15.3,Agus R.,3703130,Selesai
+BD-0113,2024-12-12,December,HC-03,Electrical/Control,Kabel Power,Rendah,5.0,6.6,Fajar M.,4564521,Pending
+BD-0114,2024-12-15,December,HC-04,Electrical/Control,Sensor Limit,Tinggi,0.9,2.4,Fajar M.,2301464,Selesai
+BD-0115,2024-12-16,December,HC-01,Electrical/Control,Relay,Sedang,0.7,1.4,Dani P.,3831601,Selesai
+BD-0116,2024-12-18,December,HC-05,Electrical/Control,Sensor Limit,Sedang,4.6,6.3,Fajar M.,3229192,Selesai
+BD-0117,2024-12-23,December,HC-04,Planned Overhaul,Overhaul Berkala,Sedang,1.5,3.7,Dani P.,1575383,Pending
+BD-0118,2024-12-25,December,HC-03,Electrical/Control,Relay,Tinggi,0.5,2.9,Dani P.,2904969,Selesai
+BD-0119,2024-12-25,December,HC-03,Electrical/Control,Kabel Power,Tinggi,2.8,5.3,Fajar M.,135153,Selesai
+BD-0120,2024-12-26,December,HC-02,Electrical/Control,Kontaktor,Sedang,11.0,12.5,Eko W.,4148488,Selesai
